@@ -134,7 +134,7 @@
 /* Image Fit */
 .image_fit{
   object-fit: cover;
-  object-position: 0 -78px;
+  object-position: 0 -75px;
 }
 
 .mochaBrown{

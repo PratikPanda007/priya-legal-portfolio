@@ -43,7 +43,7 @@ const Hero = () => {
               <div className="w-80 h-80 lg:w-96 lg:h-96 rounded-full bg-gradient-to-br from-blue-100 to-slate-100 flex items-center justify-center shadow-2xl">
                 <div className="w-72 h-72 lg:w-88 lg:h-88 rounded-full bg-white flex items-center justify-center overflow-hidden">
                   <img 
-                    src="/Priya1.jpeg"
+                    src="/Priya3.png"
                     alt="Priya Banerjee - Legal Professional"
                     className="w-full h-full object-cover rounded-full image_fit"
                   />
